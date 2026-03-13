@@ -21,3 +21,9 @@ Web3 researcher exploring blockchain infrastructure and decentralized AI ecosyst
 ## Goal
 
 Participating in early-stage decentralized networks, testing systems and learning about emerging blockchain and AI technologies.
+## Current Activities
+
+- Exploring early-stage blockchain ecosystems
+- Participating in testnets and devnets
+- Researching decentralized AI infrastructure
+- Following development of modular blockchain architectures
